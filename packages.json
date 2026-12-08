@@ -193,6 +193,10 @@
 	{
 		"package":"projectData.Seurat",
 		"url":"https://github.com/blaserlab/projectData.Seurat"
+	},
+	{
+		"package":"projectData.arrow",
+		"url":"https://github.com/blaserlab/projectData.arrow"
 	}
 
 ]
